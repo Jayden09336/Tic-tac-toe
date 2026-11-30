@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Placeholder1\\x64\\Debug\\Board.obj",
+            "outputs": [
+                "Placeholder1\\x64\\Debug\\Board.h.obj.dt.module.json",
+                "Placeholder1\\x64\\Debug\\Board.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
